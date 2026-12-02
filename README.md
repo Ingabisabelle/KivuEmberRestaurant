@@ -1,10 +1,13 @@
-Personal Information
+PERSONAL INFORMATION
 
-Name:INGABIRE Isabelle
+Name: INGABIRE Isabelle
 
-Registration Number:BBICTE252601221
+Registration Number: BBICTE252601221
 
-Program:BBICTE (2025–2026)
+Program: BBICTE (2025–2026)
+
+
+PROJECT
 
 Kivu Ember Restaurant Website
 

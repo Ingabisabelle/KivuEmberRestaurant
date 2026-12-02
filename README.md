@@ -1,11 +1,15 @@
 Personal Information
+
 Name:INGABIRE Isabelle
+
 Registration Number:BBICTE252601221
+
 Program:BBICTE (2025–2026)
 
 Kivu Ember Restaurant Website
 
 A dynamic, multi-page restaurant web application built with PHP, MySQL, HTML, CSS, and JavaScript.
+
 It allows visitors to explore the restaurant's story, browse the menu, make table reservations, and send inquiries through a contact page.
 
 Project Structure
